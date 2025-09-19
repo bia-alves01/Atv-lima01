@@ -1,0 +1,43 @@
+header{
+    background-color: #819ede;
+    width: 100%;
+    text-align: center;
+    color: #004068;
+}
+
+body {
+    background-color: #79bcd6;
+    display: flex;
+    flex-direction: column;;
+    justify-content: center;
+    font-family:  Georgia;
+    text-emphasis: none;
+    color: #005b93;
+
+
+}
+section{
+    color: #6dabea;
+}
+img {
+    width: 300px;
+    height: 200px;
+    margin: 30px;
+    border-radius: 50px;
+    align-self: center;
+}
+footer {
+    height: 30px;
+    background-color: #609dee;
+    width: 100%;
+    text-align: center;
+    color:#3f71b7 ;
+
+}
+nav {
+
+    background-color: #1260b4;
+    width: 100%;
+    text-align: center;
+    color: #417ed3;
+}
